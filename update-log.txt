@@ -4,7 +4,7 @@
 文明之旅: 可播放 16/16 集
 小fool人: 可播放 16/16 集
 Talk三联: 可播放 17/17 集
-her edition: 可播放 10/10 集
+her edition: 节目页读取失败（The read operation timed out）
 时雨集: 可播放 16/16 集
 马尔克斯的朋友: 可播放 16/16 集
 Freakonomics Radio: 可播放 202 集（RSS）
