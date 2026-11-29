@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -4958,6 +4958,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "2408a92e0a60529738cfe3cf",
+     "title": "Why the Road to Rosie Starts With a Vacuum | Matic",
+     "min": 19,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/9494846d-8091-4dd0-bc8b-d73a61b3a149/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=9494846d-8091-4dd0-bc8b-d73a61b3a149&feed=JGE3yC0V",
+     "date": "2026-11-29"
+    },
     {
      "id": "0d49da47a1baf43b4ffc6c25",
      "title": "If AI Can Do the Math, What Do the Mathematicians Do?",
