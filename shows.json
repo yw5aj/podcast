@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -4958,6 +4958,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "a66844bc1fe41e2841de07f1",
+     "title": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
+     "min": 50,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/b91f2671-462b-42b0-991d-8bec1ae6f13f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=b91f2671-462b-42b0-991d-8bec1ae6f13f&feed=JGE3yC0V",
+     "date": "2026-11-30"
+    },
     {
      "id": "2408a92e0a60529738cfe3cf",
      "title": "Why the Road to Rosie Starts With a Vacuum | Matic",
