@@ -8108,6 +8108,13 @@
    "country": "cn",
    "episodes": [
     {
+     "id": "7767bcdc102a9fe85c574603",
+     "title": "E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业",
+     "min": 56,
+     "audio": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/d7fb0d26-b036-4b72-89db-cbe5babc3e57.mp3",
+     "date": "2026-12-01"
+    },
+    {
      "id": "9495260543d6508798007112",
      "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
      "min": 109,
