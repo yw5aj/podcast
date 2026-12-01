@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -124,6 +124,13 @@
    "id": "68981df29e7bcd326eb91d88",
    "title": "罗永浩的十字路口",
    "episodes": [
+    {
+     "id": "6b0e25198006ecbdc5ffe607",
+     "title": "张国伟×罗永浩！用貌似最不正经的方式，坚持生命中最认真对待的事",
+     "min": 132,
+     "date": "2026-11-30",
+     "audio": "https://media.xyzcdn.net/68981df29e7bcd326eb91d88/lrEzVkTQiI20l4JA_UWQCuVCYOgD.m4a"
+    },
     {
      "id": "6afbb377fe62f8f52c4c4f3a",
      "title": "纪录片导演陈晓卿×罗永浩！他一直被命运推着，却走出了自己的路",
