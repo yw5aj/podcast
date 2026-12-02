@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -8116,7 +8116,7 @@
    "episodes": [
     {
      "id": "7767bcdc102a9fe85c574603",
-     "title": "E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业",
+     "title": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
      "min": 56,
      "audio": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/d7fb0d26-b036-4b72-89db-cbe5babc3e57.mp3",
      "date": "2026-12-01"
