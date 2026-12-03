@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -2473,6 +2473,13 @@
    "find": "No Priors",
    "country": "us",
    "episodes": [
+    {
+     "id": "cde764ee9fda8ad5fdca0c90",
+     "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+     "min": 38,
+     "audio": "https://traffic.megaphone.fm/PDP9765743126.mp3",
+     "date": "2026-12-03"
+    },
     {
      "id": "bad305a8d9219ba80e0d9370",
      "title": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
