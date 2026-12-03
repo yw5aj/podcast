@@ -4987,6 +4987,13 @@
    "country": "us",
    "episodes": [
     {
+     "id": "9ea68886898576e864e18499",
+     "title": "Why It Still Matters to Know What’s AI | Pangram’s Max Spero",
+     "min": 51,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f3af5f95-e6a7-464a-b42f-2d50daf046ff/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f3af5f95-e6a7-464a-b42f-2d50daf046ff&feed=JGE3yC0V",
+     "date": "2026-12-03"
+    },
+    {
      "id": "98bb61fd75f997e91fd14d44",
      "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
      "min": 57,
