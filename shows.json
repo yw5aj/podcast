@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -1049,6 +1049,13 @@
    "find": "Freakonomics Radio",
    "country": "us",
    "episodes": [
+    {
+     "id": "f45921cb1265c0f2ad98d461",
+     "title": "698. Is Happiness the Wrong Goal?",
+     "min": 61,
+     "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4",
+     "date": "2026-12-04"
+    },
     {
      "id": "f115c567161fed86cd3facd7",
      "title": "697. Whose Game Are You Playing?",
