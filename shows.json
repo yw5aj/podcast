@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -5000,6 +5000,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "e68dd5c0e70b2c865df9bdb4",
+     "title": "Sam Altman: “We’re on the Eve of the Singularity”",
+     "min": 47,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/c52b544f-0d10-4a4a-833f-109c0fe7fc7b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=c52b544f-0d10-4a4a-833f-109c0fe7fc7b&feed=JGE3yC0V",
+     "date": "2026-12-06"
+    },
     {
      "id": "053a45f4628fede10e80269c",
      "title": "Who Decides Which AI Model Is Best? | Arena",
