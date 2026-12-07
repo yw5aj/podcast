@@ -8206,6 +8206,13 @@
    "country": "cn",
    "episodes": [
     {
+     "id": "a5f4f37e0ae941ce73507fa3",
+     "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+     "min": 100,
+     "audio": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3",
+     "date": "2026-12-07"
+    },
+    {
      "id": "7767bcdc102a9fe85c574603",
      "title": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
      "min": 56,
