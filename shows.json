@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -5007,6 +5007,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "efc3475436aedb1f3b5f6910",
+     "title": "The Parts Bottlenecking American Manufacturing | Amca",
+     "min": 43,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/5cab5751-c9d8-481b-b34f-5a256cc9a0f0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=5cab5751-c9d8-481b-b34f-5a256cc9a0f0&feed=JGE3yC0V",
+     "date": "2026-12-09"
+    },
     {
      "id": "1470067fb89c9db6784e2b9d",
      "title": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
