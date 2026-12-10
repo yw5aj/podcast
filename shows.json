@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -2494,6 +2494,13 @@
    "find": "No Priors",
    "country": "us",
    "episodes": [
+    {
+     "id": "87b800ad1751bf848d24df48",
+     "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+     "min": 49,
+     "audio": "https://traffic.megaphone.fm/PDP6562642866.mp3",
+     "date": "2026-12-10"
+    },
     {
      "id": "cde764ee9fda8ad5fdca0c90",
      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
