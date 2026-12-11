@@ -1064,6 +1064,13 @@
    "country": "us",
    "episodes": [
     {
+     "id": "8525467e6b92c8cf07870a2a",
+     "title": "699. Is a Chatbot as Good as a Therapist?",
+     "min": 58,
+     "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4",
+     "date": "2026-12-11"
+    },
+    {
      "id": "f45921cb1265c0f2ad98d461",
      "title": "698. Is Happiness the Wrong Goal?",
      "min": 61,
@@ -5014,6 +5021,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "de08255cbaf3c97371a97a76",
+     "title": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
+     "min": 56,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/3f681b05-fa1c-4b6e-b466-bf3df5f73e35/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=3f681b05-fa1c-4b6e-b466-bf3df5f73e35&feed=JGE3yC0V",
+     "date": "2026-12-11"
+    },
     {
      "id": "5d6ab274e569d6e7b0d19c4a",
      "title": "The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald",
