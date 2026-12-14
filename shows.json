@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -5028,6 +5028,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "f3a81f3e316fb9e4bd6753d3",
+     "title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
+     "min": 61,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/4400e414-dc1f-4688-bf80-1a18a90757e3/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=4400e414-dc1f-4688-bf80-1a18a90757e3&feed=JGE3yC0V",
+     "date": "2026-12-14"
+    },
     {
      "id": "1162002746b9d00e6341daff",
      "title": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
