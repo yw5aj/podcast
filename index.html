@@ -2,6 +2,8 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
+<meta name="app-version" content="1.8">
+<meta name="app-date" content="2026-12-13">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#171c2b" media="(prefers-color-scheme: dark)">
@@ -182,6 +184,9 @@
 <script>
 // 节目数据在 shows.json 里，由 GitHub Actions 定时更新；本页只负责播放和记进度。
 // 首页：小封面入口 + 听到一半的 + 新出的。#s-<节目id> 是节目页，#queue 是播放列表。
+const pageMeta = n => (document.querySelector('meta[name="' + n + '"]') || {}).content || "";
+const APP_VER = pageMeta("app-version");
+const APP_DATE = pageMeta("app-date");
 const SKIP = 15;
 const RATES = [0.8, 1, 1.25, 1.5, 1.75, 2, 2.5, 3];
 const SLEEPS = [15, 30, 60, -1]; // 分钟；-1 = 放完这一集
@@ -569,6 +574,14 @@ function settingsView(list) {
   const fb = el("div", "bk"); fb.style.marginTop = "10px"; fb.appendChild(fold);
   list.appendChild(fb);
   if (showsOpen) SHOWS.forEach(x => list.appendChild(manageRow(x)));
+  // 版本号：确认手机上用的是不是最新版
+  list.appendChild(el("div", "lead", "版本"));
+  const vb = el("div", "bk"); vb.style.marginTop = "10px";
+  const ver = el("button", "act");
+  ver.append(el("b", null, "v" + APP_VER + " · " + APP_DATE), el("span", null, "看更新记录"));
+  ver.onclick = () => window.open("https://github.com/yw5aj/podcast/blob/main/CHANGELOG.md", "_blank");
+  vb.appendChild(ver);
+  list.appendChild(vb);
 }
 
 // ----- 渲染 -----
@@ -871,7 +884,22 @@ if ("mediaSession" in navigator) {
   set("nexttrack", () => skip(SKIP));
   set("seekto", d => { if (d && d.seekTime != null) { a.currentTime = d.seekTime; record(true); } });
 }
-document.addEventListener("visibilitychange", () => { if (document.hidden) record(true); else showSleep(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) record(true); else { showSleep(); checkUpdate(); } });
+
+// ----- 自动更新：切回来时看一眼有没有新版；没在播就直接刷新，在播就等下次 -----
+async function checkUpdate() {
+  try {
+    const html = await (await fetch("./?u=" + Date.now(), { cache: "no-store" })).text();
+    const m = /name="app-version" content="([^"]+)"/.exec(html);
+    if (!m || m[1] === APP_VER) return;
+    let tried = null; try { tried = localStorage.getItem("xyzplayer.updTried"); } catch (e) {}
+    if (tried === m[1]) return;           // 刷新过一次还是旧的（网站缓存没过期），别反复刷
+    if (!a.paused) return;                // 正在播：不打断，下次切回来再说
+    try { localStorage.setItem("xyzplayer.updTried", m[1]); } catch (e) {}
+    record(true);
+    location.reload();
+  } catch (e) {}
+}
 window.addEventListener("pagehide", () => record(true));
 
 // ----- 启动 -----
