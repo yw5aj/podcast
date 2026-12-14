@@ -752,8 +752,8 @@ a.addEventListener("timeupdate", () => {
   }
   record(false);
 });
-a.addEventListener("play", () => { $("play").innerHTML = ICON_PAUSE; $("play").setAttribute("aria-label", "暂停"); showMsg(""); });
-a.addEventListener("pause", () => { $("play").innerHTML = ICON_PLAY; $("play").setAttribute("aria-label", "播放"); record(true); render(); });
+a.addEventListener("play", () => { a.preload = "auto"; msState("playing"); $("play").innerHTML = ICON_PAUSE; $("play").setAttribute("aria-label", "暂停"); showMsg(""); });
+a.addEventListener("pause", () => { msState("paused"); $("play").innerHTML = ICON_PLAY; $("play").setAttribute("aria-label", "播放"); record(true); render(); });
 a.addEventListener("ended", () => {
   const p = state.prog[cur] = state.prog[cur] || {};
   p.done = true; p.t = 0;
@@ -770,7 +770,24 @@ a.addEventListener("error", () => {
   showMsg("这一集放不出来。先检查网络；网络没问题的话，是这一集的音频地址有误。");
 });
 a.addEventListener("waiting", () => { if (!a.paused) showMsg("缓冲中…"); });
-a.addEventListener("playing", () => showMsg(""));
+a.addEventListener("playing", () => { showMsg(""); msState("playing"); });
+// 告诉系统"正在放"：Android 17 收紧了后台音频，媒体会话状态和进度报准一些，浏览器的后台播放服务更不容易被停
+function msState(st) {
+  if (!("mediaSession" in navigator)) return;
+  try { navigator.mediaSession.playbackState = st; } catch (e) {}
+  msPos();
+}
+function msPos() {
+  if (!("mediaSession" in navigator) || !navigator.mediaSession.setPositionState) return;
+  if (!isFinite(a.duration) || a.duration <= 0) return;
+  try {
+    navigator.mediaSession.setPositionState({ duration: a.duration, playbackRate: a.playbackRate || 1,
+      position: Math.min(Math.max(0, a.currentTime), a.duration) });
+  } catch (e) {}
+}
+a.addEventListener("ratechange", msPos);
+a.addEventListener("seeked", msPos);
+a.addEventListener("durationchange", msPos);
 
 // ----- 倍速和定时：点开一排直接选 -----
 function openPanel(kind) {
