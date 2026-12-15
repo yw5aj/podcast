@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -5028,6 +5028,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "dbf95f01419ac36bb726e466",
+     "title": "AI Needs a New Capital Playbook | Alan Waxman",
+     "min": 53,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/1e62f586-e42e-4912-9bf0-d636ed5cbf6c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=1e62f586-e42e-4912-9bf0-d636ed5cbf6c&feed=JGE3yC0V",
+     "date": "2026-12-15"
+    },
     {
      "id": "f3a81f3e316fb9e4bd6753d3",
      "title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
