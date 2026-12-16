@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -5042,6 +5042,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "53696e7acb3550974f8eb6c0",
+     "title": "The Big Ideas Shaping 2027",
+     "min": 26,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/d0f43be3-44dd-4664-9896-82494cfdf2e9/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=d0f43be3-44dd-4664-9896-82494cfdf2e9&feed=JGE3yC0V",
+     "date": "2026-12-16"
+    },
     {
      "id": "dbf95f01419ac36bb726e466",
      "title": "AI Needs a New Capital Playbook | Alan Waxman",
