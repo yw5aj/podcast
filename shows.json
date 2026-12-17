@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -2522,6 +2522,13 @@
    "find": "No Priors",
    "country": "us",
    "episodes": [
+    {
+     "id": "b48319a81e79056ded4ddde1",
+     "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+     "min": 28,
+     "audio": "https://traffic.megaphone.fm/PDP3056685044.mp3",
+     "date": "2026-12-17"
+    },
     {
      "id": "87b800ad1751bf848d24df48",
      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
