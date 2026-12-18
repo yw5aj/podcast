@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -1077,6 +1077,13 @@
    "find": "Freakonomics Radio",
    "country": "us",
    "episodes": [
+    {
+     "id": "ce66f6b952e9182a47da7bdb",
+     "title": "“The Greatest Piece of Participatory Art Ever Created” (Update)",
+     "min": 58,
+     "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/8f5fafb8-d387-402b-8c0a-6a779588991b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=8f5fafb8-d387-402b-8c0a-6a779588991b&feed=Y8lFbOT4",
+     "date": "2026-12-18"
+    },
     {
      "id": "919be013ea500ca8ab1b03f0",
      "title": "Is Screen Time as Poisonous as We Think? (Update)",
@@ -5056,6 +5063,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "31d5c29feaa88c63b2ee12d4",
+     "title": "The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz",
+     "min": 51,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f5daa2f0-6ec8-4b42-8ec8-f0f5acd2b198/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f5daa2f0-6ec8-4b42-8ec8-f0f5acd2b198&feed=JGE3yC0V",
+     "date": "2026-12-18"
+    },
     {
      "id": "218f84e5708438a3bb0b5517",
      "title": "Why Venture Is Still Undersized | StepStone’s Brian Borton",
