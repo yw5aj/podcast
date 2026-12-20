@@ -8388,6 +8388,13 @@
    "country": "cn",
    "episodes": [
     {
+     "id": "2d71ac9b88e37c95b56ca2ab",
+     "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+     "min": 91,
+     "audio": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3",
+     "date": "2026-12-20"
+    },
+    {
      "id": "a5f4f37e0ae941ce73507fa3",
      "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
      "min": 100,
