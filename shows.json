@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -5070,6 +5070,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "614ef6cbb22eb551dc0773c2",
+     "title": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji",
+     "min": 79,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7c28b01a-7997-40a4-ac31-f96d3c27507e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7c28b01a-7997-40a4-ac31-f96d3c27507e&feed=JGE3yC0V",
+     "date": "2026-12-20"
+    },
     {
      "id": "34bf0dab7605dbad01f3ca05",
      "title": "Martin Casado: Go Find the Frontier | Dialectic",
