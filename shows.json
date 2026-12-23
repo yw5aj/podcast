@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -5084,6 +5084,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "fc004703d07c80a2733b52d1",
+     "title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+     "min": 79,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/daf4bd2a-b3cd-48ce-a1be-7aaa543dc4bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=daf4bd2a-b3cd-48ce-a1be-7aaa543dc4bd&feed=JGE3yC0V",
+     "date": "2026-12-23"
+    },
     {
      "id": "ef9f95d5fd0c1751b8dd0359",
      "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
