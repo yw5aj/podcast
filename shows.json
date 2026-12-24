@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -5084,6 +5084,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "58f5d3c5cee091ac24bd4c92",
+     "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+     "min": 42,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/37b3fbe5-2aae-4e09-b27a-de43cb179cbd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=37b3fbe5-2aae-4e09-b27a-de43cb179cbd&feed=JGE3yC0V",
+     "date": "2026-12-24"
+    },
     {
      "id": "fc004703d07c80a2733b52d1",
      "title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
