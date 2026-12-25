@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -1091,6 +1091,13 @@
    "find": "Freakonomics Radio",
    "country": "us",
    "episodes": [
+    {
+     "id": "7d8fcc40c4e5190c125ae56a",
+     "title": "How Handel Got His Mojo Back (Update)",
+     "min": 58,
+     "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/14c94109-64d7-460c-90ec-02521cbadc1d/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=14c94109-64d7-460c-90ec-02521cbadc1d&feed=Y8lFbOT4",
+     "date": "2026-12-25"
+    },
     {
      "id": "ce66f6b952e9182a47da7bdb",
      "title": "“The Greatest Piece of Participatory Art Ever Created” (Update)",
@@ -5084,6 +5091,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "53499d35df4dec374ef5deac",
+     "title": "REPLAY: Inside Apple Software Design [2019]",
+     "min": 97,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7fa99e20-6cad-43b4-8c24-41484536a362/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7fa99e20-6cad-43b4-8c24-41484536a362&feed=JGE3yC0V",
+     "date": "2026-12-25"
+    },
     {
      "id": "58f5d3c5cee091ac24bd4c92",
      "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
