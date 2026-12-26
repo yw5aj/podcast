@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -613,6 +613,13 @@
    "id": "61e7b5314675a08411f51319",
    "title": "Talk三联",
    "episodes": [
+    {
+     "id": "6b2e420f9f0fd4d038fffe69",
+     "title": "EP300 世界有太多不如意，想把日子握在自己手心里",
+     "min": 72,
+     "date": "2026-12-26",
+     "audio": "https://media.xyzcdn.net/61e7b5314675a08411f51319/ng1D7HOCFw6ByktfIXjttbdTTZTQ.m4a"
+    },
     {
      "id": "6b250794f59d3cbe226e619d",
      "title": "EP299 从异乡到故土：流散海外的中国文物，如何归来？",
