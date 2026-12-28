@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -5098,6 +5098,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "b4dc2bf73f46e41eb31f64bc",
+     "title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
+     "min": 62,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/9604bbcf-7c71-4ab5-8e4a-ed92628d1101/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=9604bbcf-7c71-4ab5-8e4a-ed92628d1101&feed=JGE3yC0V",
+     "date": "2026-12-28"
+    },
     {
      "id": "53499d35df4dec374ef5deac",
      "title": "REPLAY: Inside Apple Software Design [2019]",
