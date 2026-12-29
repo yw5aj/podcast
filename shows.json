@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -5098,6 +5098,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "c84371fcd570303c28d767d5",
+     "title": "REPLAY: Designing a Culture of Reinvention [2020]",
+     "min": 43,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/517cea1e-8490-451b-b281-6a6e46982ecd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=517cea1e-8490-451b-b281-6a6e46982ecd&feed=JGE3yC0V",
+     "date": "2026-12-29"
+    },
     {
      "id": "b4dc2bf73f46e41eb31f64bc",
      "title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
