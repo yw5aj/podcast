@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -613,6 +613,13 @@
    "id": "61e7b5314675a08411f51319",
    "title": "Talk三联",
    "episodes": [
+    {
+     "id": "6b351f9f90045df5cbfb4173",
+     "title": "EP301独家｜饶晓志、陈建斌：八年过去，无名之辈还想「做大做强」吗？",
+     "min": 44,
+     "date": "2026-12-31",
+     "audio": "https://media.xyzcdn.net/61e7b5314675a08411f51319/nhDpzkJIOgEmS66TlOCRU86CPrik.m4a"
+    },
     {
      "id": "6b351b648fa7773328fb11e2",
      "title": "中场时间丨2026年终特辑：我们手搓了一些大结果，也学会了“不烧心”",
@@ -5112,6 +5119,13 @@
    "find": "The a16z Show",
    "country": "us",
    "episodes": [
+    {
+     "id": "a9645cc92c5222e54270280c",
+     "title": "REPLAY: Making Culture, Making Influence: Dapper Dan [2019]",
+     "min": 68,
+     "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/62cd02b9-0224-49ed-a6ca-aa37b448adb2/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=62cd02b9-0224-49ed-a6ca-aa37b448adb2&feed=JGE3yC0V",
+     "date": "2026-12-31"
+    },
     {
      "id": "2d9c071b77aea1526242dec0",
      "title": "REPLAY: Straight Outta Compton, The Interview [2015]",
