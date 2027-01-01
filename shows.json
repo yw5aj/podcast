@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -613,6 +613,13 @@
    "id": "61e7b5314675a08411f51319",
    "title": "Talk三联",
    "episodes": [
+    {
+     "id": "6b3641df8fa7773328fcd74c",
+     "title": "中场时间丨你好，2027！不必急着成为更好的人，先好好生活",
+     "min": 51,
+     "date": "2027-01-01",
+     "audio": "https://media.xyzcdn.net/61e7b5314675a08411f51319/njcBQqTOv9crwYDdVxKzkjEg7FOA.m4a"
+    },
     {
      "id": "6b351f9f90045df5cbfb4173",
      "title": "EP301独家｜饶晓志、陈建斌：八年过去，无名之辈还想「做大做强」吗？",
