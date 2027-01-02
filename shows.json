@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "shows": [
   {
    "id": "625635587bfca4e73e990703",
@@ -613,6 +613,13 @@
    "id": "61e7b5314675a08411f51319",
    "title": "Talk三联",
    "episodes": [
+    {
+     "id": "6b3711b18fa7773328fda10b",
+     "title": "EP302 重新分工：当我们把脸、工作和文字，都交给AI",
+     "min": 91,
+     "date": "2027-01-02",
+     "audio": "https://media.xyzcdn.net/61e7b5314675a08411f51319/nsLWvYjPDF9XL3Uqjex9pxree8oY.m4a"
+    },
     {
      "id": "6b3641df8fa7773328fcd74c",
      "title": "中场时间丨你好，2027！不必急着成为更好的人，先好好生活",
